@@ -269,3 +269,10 @@ Cada ciclo de melhoria anota aqui o que viu nos dados e o que mudou.
 - **Erro achado:** o campo GameClient+0x2a4 que eu usava como seu lugar dava 0. Numa mesa com 8 jogadores da Steam, você (Oi gatona) estava no lugar 1, e o app teria lido as cartas e fichas de outro jogador como suas.
 - **Correção:** o seu lugar agora é o registro com o seu ID da Steam (+0x40), tirado do registro do Windows (conta ativa da Steam). Se não achar você na mesa, a memória não é usada e fica a leitura de tela.
 - **Cartas dos outros:** nessa mesa todos eram jogadores reais da Steam (nenhum bot), então nenhuma carta foi mostrada.
+
+### 15/12 ~23:50: correções na mesa lida da memória (Prominence)
+- **Mesa da mão anterior no começo da mão:** a lista de flop/turn do jogo só é limpa quando sai o flop novo. Agora, se ninguém pôs fichas em rodada anterior, a mesa é tratada como vazia (pré-flop).
+- **River:** não vinha quando havia cartas mostradas na mesa. Agora vem da lista de 5 cartas em GameClient+0x628, guardando o valor que sobrou da mão passada para não confundir.
+- **Suas cartas:** continuam aparecendo depois de você desistir (antes viravam "?").
+- **Conferido ao vivo:** flop, turn e river bateram com a tela, chegando antes dela. As diferenças na comparação foram momentos em que a tela ainda animava ou estava coberta.
+- **Assistente:** reaberto pela pasta nova (Downloads\assistentes-poker).

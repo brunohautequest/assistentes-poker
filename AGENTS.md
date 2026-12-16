@@ -79,7 +79,11 @@ Arquivos/pastas de dados (não versionados no git por serem grandes): `gravacoes
 - ATENÇÃO: +0x2a4 NÃO é o lugar do usuário (erro já corrigido). O lugar do usuário é o registro cujo ID da
   Steam (+0x40) é igual à conta ativa da Steam (registro do Windows `HKCU\Software\Valve\Steam\ActiveProcess`,
   `ActiveUser` + 76561197960265728).
-- River: vem dos objetos da classe `Card` (valor em +0x238), porque não fica junto do flop/turn.
+- River: 5ª carta da lista de bytes em GameClient+0x628 (as 4 primeiras repetem flop e turn). Ali sobra
+  a carta da mão anterior até sair o river novo; o app guarda o valor que havia quando saiu o turn e só aceita
+  quando mudar (ou quando a carta estiver virada nos objetos `Card`, valor em +0x238).
+- Antes do flop a lista do flop/turn ainda tem as cartas da mão anterior: se ninguém pôs fichas em rodada
+  anterior (+0x30 de todos = 0), a mesa é tratada como vazia.
 - Pote = soma de (aposta + o que já pôs antes) de todos. Conferido no pré-flop e no flop; turn/river e mesas
   com 3+ adversários ainda não foram conferidos.
 - Cartas: 1..13 ouros, 14..26 paus, 27..39 copas, 40..52 espadas, do 2 ao Ás.

@@ -13,7 +13,8 @@ Registro de cada lugar:
   +0x24 e +0x48 as duas cartas (1..52)  +0x40 ID da Steam (pessoas)  +0x50 nome  +0x78 nome de bot ("Npc:...")
 Seu lugar: o registro com o seu ID da Steam (do registro do Windows).
 Cartas: 1..13 ouros, 14..26 paus, 27..39 copas, 40..52 espadas, do 2 ao Ás.
-O river não fica junto do flop/turn: vem dos objetos de carta (classe Card, valor em +0x238).
+River: 5ª carta da lista de bytes em GameClient+0x628 (com proteção contra a sobra da mão anterior).
+Antes do flop, a lista do flop/turn ainda tem as cartas da mão passada: sem fichas em rodada anterior = mesa vazia.
 
 As cartas de quem não é você só são lidas para bots (nome começando com "Npc:") e só quando você liga
 o VER CARTAS. Cartas de pessoas de verdade nunca são lidas."""
@@ -59,6 +60,8 @@ class MesaMemoria:
         self._trava = threading.Lock()
         self.steam_id = meu_steam_id()
         self._ids = {}  # registro do lugar -> ID da Steam (ou "" se não tiver: bot)
+        self._chave_turn = None   # flop+turn da mão atual
+        self._rio_velho = None    # o que havia no lugar do river quando saiu o turn (sobra da mão passada)
         threading.Thread(target=self._iniciar, daemon=True).start()
 
     # ---------- preparação ----------
@@ -199,9 +202,17 @@ class MesaMemoria:
         if len(mesa_v) not in (0, 3, 4):
             mesa_v = mesa_v[:3] if len(mesa_v) > 3 else []
         if len(mesa_v) == 4:
-            extra = [v for v in self._cartas_dos_objetos() if v not in mesa_v]
-            if len(extra) == 1:
-                mesa_v.append(extra[0])
+            # river: 5ª carta da lista de bytes em +0x628 (as 4 primeiras = flop e turn). Ali sobra a carta da
+            # mão passada até sair o river novo: vale quando mudou desde o turn ou quando está virada na mesa.
+            b = u.ler(gc + 0x628, 5) or b""
+            if len(b) == 5 and list(b[:4]) == mesa_v:
+                if tuple(mesa_v) != self._chave_turn:
+                    self._chave_turn, self._rio_velho = tuple(mesa_v), b[4]
+                rio = b[4]
+                if 1 <= rio <= 52 and rio not in mesa_v and (rio != self._rio_velho or rio in self._cartas_dos_objetos()):
+                    mesa_v.append(rio)
+        if not any(l["antes"] for l in lugares):
+            mesa_v = []  # ninguém pôs fichas em rodada anterior: ainda é antes do flop (sobra da mão passada)
         mesa = [carta(v) for v in mesa_v]
         mao = [c for c in (eu["cartas"] or []) if c]
         na_mao = [l for l in lugares if l["estado"] in (4, 5)]
@@ -211,7 +222,7 @@ class MesaMemoria:
         return {
             "meu_lugar": meu, "dealer": dealer, "sb_lugar": sb_l, "bb_lugar": bb_l, "vez_lugar": vez_l,
             "situacao": situacao, "sb": sb, "bb": bb, "lugares": lugares,
-            "mao": mao if len(mao) == 2 and eu["estado"] in (4, 5) else [],
+            "mao": mao if len(mao) == 2 and eu["estado"] in (2, 3, 4, 5) else [],  # recebeu cartas nesta mão
             "mesa": mesa, "fichas": eu["fichas"], "pote": pote,
             "maior_aposta": maior, "minha_aposta": eu["aposta"], "pagar": max(0, maior - eu["aposta"]),
             "sua_vez": situacao == 3 and vez_l == meu and eu["estado"] in (4, 5),
