@@ -276,3 +276,9 @@ Cada ciclo de melhoria anota aqui o que viu nos dados e o que mudou.
 - **Suas cartas:** continuam aparecendo depois de você desistir (antes viravam "?").
 - **Conferido ao vivo:** flop, turn e river bateram com a tela, chegando antes dela. As diferenças na comparação foram momentos em que a tela ainda animava ou estava coberta.
 - **Assistente:** reaberto pela pasta nova (Downloads\assistentes-poker).
+
+### 16/12 ~02:40: leitura da memória não ficava "indisponível" para sempre (Prominence)
+- **Problema:** o assistente procurava a mesa na memória uma vez só, ao abrir. Se abrisse antes de você sentar numa mesa (ou antes do jogo), ou se você trocasse de mesa, ficava só na leitura de tela e o VER CARTAS dizia "leitura da memória indisponível".
+- **Correção (`prominence/memoria_mesa.py`):** quando a leitura falha por 3 s, ele procura a mesa de novo em segundo plano, no máximo a cada 5 s (cada procura leva ~2 s). Se o jogo foi reaberto, reabre a leitura do processo. Mesa nova limpa a memória dos IDs da Steam dos lugares.
+- **Também:** desfeita a mudança na linha 189 que lia as cartas de jogadores reais (volta a ser só as suas e, com VER CARTAS, as dos bots).
+- **Conferido:** teste separado (abrir normal: 4 s; mesa perdida: voltou em 5,5 s; jogo "fechado" e depois aberto: voltou em 7 s) e ao vivo: assistente reaberto enquanto você procurava partida; ao sentar (02:41:19) passou sozinho para "Lendo a memória do jogo" com A♠ K♥ e "Na mesa: 6 · da memória".

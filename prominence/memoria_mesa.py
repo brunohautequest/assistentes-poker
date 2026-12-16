@@ -62,22 +62,35 @@ class MesaMemoria:
         self._ids = {}  # registro do lugar -> ID da Steam (ou "" se não tiver: bot)
         self._chave_turn = None   # flop+turn da mão atual
         self._rio_velho = None    # o que havia no lugar do river quando saiu o turn (sobra da mão passada)
-        threading.Thread(target=self._iniciar, daemon=True).start()
+        self._procurando = True   # procurando a mesa agora (em segundo plano)
+        self._t_procura = 0.0     # quando terminou a última procura
+        self._t_falha = None      # desde quando a leitura está falhando
+        threading.Thread(target=self._procurar, daemon=True).start()
 
     # ---------- preparação ----------
-    def _iniciar(self):
+    def _procurar(self):
+        """Acha a mesa na memória. Roda quando o app abre e de novo sempre que a leitura falha:
+        o app abriu antes de você sentar numa mesa, você trocou de mesa ou o jogo foi reaberto."""
         try:
-            u = U.Unreal()
-            u.achar_gnames()
-            u.achar_gobjects()
-            self.u = u
-            self._achar_objetos()
-            self.ok = self.gc is not None
-            if not self.ok:
-                self.erro = "não achei o GameClient (entre numa mesa)"
-        except Exception as e:  # jogo fechado, versão diferente: fica a leitura de tela
-            self.erro = repr(e)
+            u = self.u
+            if u is None or not u.ler(u.gobjects, 8):  # primeira vez, ou o jogo foi fechado/reaberto
+                u = U.Unreal()
+                u.achar_gnames()
+                u.achar_gobjects()
+                with self._trava:
+                    self.u, self.gc, self._classe_card, self._cartas = u, None, None, []
+            gc = self._achar_objetos()
+            if gc is None:
+                with self._trava:
+                    self.gc = None
+            self.ok = gc is not None
+            self.erro = None if self.ok else "não achei a mesa (entre numa mesa)"
+        except (Exception, SystemExit) as e:  # jogo fechado ou versão diferente: fica a leitura de tela
             self.ok = False
+            self.erro = str(e) if isinstance(e, SystemExit) else repr(e)
+        finally:
+            self._t_procura = time.time()
+            self._procurando = False
 
     def _achar_objetos(self):
         u = self.u
@@ -100,10 +113,13 @@ class MesaMemoria:
         if self._classe_card and not cartas:
             cartas = [o for o in (u.objeto(i) for i in range(num)) if o and u.classe(o) == self._classe_card]
         with self._trava:
-            if gc:
+            if gc and gc != self.gc:
                 self.gc = gc
+                self._ids = {}  # mesa nova: os registros dos lugares são outros
+                self._chave_turn = self._rio_velho = None
             self._cartas = [o for o in cartas if not (u.nome_obj(o) or "").startswith("Default__")]
             self._t_cartas = time.time()
+        return gc
 
     def _cartas_dos_objetos(self):
         """Valores das cartas viradas na mesa pelos objetos Card (usado só para o river)."""
@@ -136,13 +152,22 @@ class MesaMemoria:
 
     def ler(self, ver_cartas=False):
         """Estado da mesa (dict) ou None se a memória não estiver disponível."""
-        if not self.ok:
-            return None
-        try:
-            return self._ler(ver_cartas)
-        except Exception as e:
-            self.erro = repr(e)
-            return None
+        r = None
+        if self.ok:
+            try:
+                r = self._ler(ver_cartas)
+            except Exception as e:
+                self.erro = repr(e)
+        agora = time.time()
+        if r is not None:
+            self._t_falha = None
+            return r
+        # sem leitura há 3 s: procura a mesa de novo em segundo plano (no máximo a cada 5 s)
+        self._t_falha = self._t_falha or agora
+        if agora - self._t_falha >= 3 and agora - self._t_procura >= 5 and not self._procurando:
+            self._procurando = True
+            threading.Thread(target=self._procurar, daemon=True).start()
+        return None
 
     def _ler(self, ver_cartas):
         u, gc = self.u, self.gc

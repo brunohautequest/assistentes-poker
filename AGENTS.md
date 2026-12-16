@@ -84,6 +84,8 @@ Arquivos/pastas de dados (não versionados no git por serem grandes): `gravacoes
   quando mudar (ou quando a carta estiver virada nos objetos `Card`, valor em +0x238).
 - Antes do flop a lista do flop/turn ainda tem as cartas da mão anterior: se ninguém pôs fichas em rodada
   anterior (+0x30 de todos = 0), a mesa é tratada como vazia.
+- A mesa (GameClient) é procurada ao abrir e de novo sempre que a leitura falha por 3 s (no máximo a cada 5 s):
+  cobre abrir o app antes de sentar, trocar de mesa e reabrir o jogo (`MesaMemoria._procurar`).
 - Pote = soma de (aposta + o que já pôs antes) de todos. Conferido no pré-flop e no flop; turn/river e mesas
   com 3+ adversários ainda não foram conferidos.
 - Cartas: 1..13 ouros, 14..26 paus, 27..39 copas, 40..52 espadas, do 2 ao Ás.
