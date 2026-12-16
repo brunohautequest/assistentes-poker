@@ -1,0 +1,165 @@
+2026-12-14 22:41:31  Joguei: CALL ($10)
+2026-12-14 22:41:47  Joguei: FOLD
+2026-12-14 22:42:35  Joguei: CALL ($10)
+2026-12-14 22:42:41  Joguei: FOLD
+2026-12-14 22:43:31  Joguei: CALL ($5)
+2026-12-14 22:43:43  Joguei: BET ~$20
+2026-12-14 22:43:57  Joguei: BET ~$60
+2026-12-14 22:44:29  Joguei: CALL ($5)
+2026-12-14 22:44:37  Joguei: BET ~$40
+2026-12-14 22:54:35  Joguei: aposta/aumento de $40
+2026-12-14 22:54:40  O painel de aumento não apareceu como esperado.
+2026-12-14 22:54:40  Não consegui jogar (aposta/aumento ~$40). Jogue você desta vez.
+2026-12-14 22:54:50  O painel de aumento não apareceu como esperado.
+2026-12-14 22:54:50  Não consegui jogar (aposta/aumento ~$40). Jogue você desta vez.
+2026-12-14 22:55:11  Joguei: aposta/aumento de $145
+2026-12-14 23:09:27  Joguei: CHECK
+2026-12-14 23:09:36  Joguei: aposta/aumento de $40
+2026-12-14 23:09:49  Joguei: aposta/aumento de $160
+2026-12-14 23:10:33  Joguei: CALL ($5)
+2026-12-14 23:10:39  Joguei: CHECK
+2026-12-14 23:10:46  Joguei: CHECK
+2026-12-14 23:10:53  Joguei: CHECK
+2026-12-14 23:11:33  Joguei: CALL ($10)
+2026-12-14 23:11:55  Joguei: aposta/aumento de $40
+2026-12-14 23:12:26  Joguei: CALL ($10)
+2026-12-14 23:13:15  Joguei: aposta/aumento de $30
+2026-12-14 23:13:20  O painel de aumento não apareceu como esperado.
+2026-12-14 23:13:20  Não consegui jogar (aposta/aumento ~$30). Jogue você desta vez.
+2026-12-14 23:14:31  Joguei: aposta/aumento de $55
+2026-12-14 23:14:48  Joguei: aposta/aumento de $110
+2026-12-14 23:14:52  O painel de aumento não apareceu como esperado.
+2026-12-14 23:14:53  Não consegui jogar (aposta/aumento ~$105). Jogue você desta vez.
+2026-12-14 23:15:02  Joguei: aposta/aumento de $110
+2026-12-14 23:15:38  Joguei: CALL ($5)
+2026-12-14 23:15:47  Joguei: aposta/aumento de $40
+2026-12-14 23:15:52  Joguei: CALL ($40)
+2026-12-14 23:16:00  Joguei: aposta/aumento de $200
+2026-12-14 23:16:07  Joguei: aposta/aumento de $895
+2026-12-14 23:16:46  Joguei: CALL ($10)
+2026-12-14 23:17:02  Joguei: CHECK
+2026-12-14 23:17:09  Joguei: CHECK
+2026-12-14 23:17:19  Joguei: aposta/aumento de $25
+2026-12-14 23:17:59  Joguei: CALL ($10)
+2026-12-14 23:18:19  Joguei: aposta/aumento de $30
+2026-12-14 23:19:05  Joguei: CHECK
+2026-12-14 23:19:15  Joguei: aposta/aumento de $25
+2026-12-14 23:19:58  Joguei: aposta/aumento de $40
+2026-12-14 23:20:10  Joguei: aposta/aumento de $75
+2026-12-14 23:20:45  Joguei: FOLD
+2026-12-14 23:22:19  Joguei: CALL ($10)
+2026-12-14 23:22:38  Joguei: aposta/aumento de $30
+2026-12-14 23:22:50  Joguei: aposta/aumento de $90
+2026-12-14 23:23:03  Joguei: aposta/aumento de $270
+2026-12-14 23:23:45  Joguei: aposta/aumento de $40
+2026-12-14 23:23:57  Joguei: aposta/aumento de $85
+2026-12-14 23:24:27  Joguei: CALL ($10)
+2026-12-14 23:24:40  Joguei: CHECK
+2026-12-14 23:24:49  Joguei: CHECK
+2026-12-14 23:24:58  Joguei: CHECK
+2026-12-14 23:26:01  Joguei: CHECK
+2026-12-14 23:26:10  Joguei: aposta/aumento de $40
+2026-12-14 23:26:27  Joguei: aposta/aumento de $90
+2026-12-14 23:26:44  Joguei: aposta/aumento de $300
+2026-12-14 23:27:37  Joguei: CALL ($5)
+2026-12-14 23:27:43  Joguei: CHECK
+2026-12-14 23:27:54  Joguei: aposta/aumento de $25
+2026-12-14 23:28:01  Joguei: CHECK
+2026-12-14 23:28:44  Joguei: CALL ($10)
+2026-12-14 23:29:01  Joguei: CHECK
+2026-12-14 23:29:08  Joguei: CHECK
+2026-12-14 23:29:23  Joguei: FOLD
+2026-12-14 23:29:54  Joguei: CALL ($10)
+2026-12-14 23:29:58  Joguei: FOLD
+2026-12-14 23:31:02  Joguei: CALL ($10)
+2026-12-14 23:31:18  Joguei: aposta/aumento de $30
+2026-12-14 23:31:31  Joguei: aposta/aumento de $80
+2026-12-14 23:31:35  O painel de aumento não apareceu como esperado.
+2026-12-14 23:31:36  Não consegui jogar (aposta/aumento ~$75). Jogue você desta vez.
+2026-12-14 23:31:50  Joguei: aposta/aumento ~$75
+2026-12-14 23:32:00  Joguei: aposta/aumento de $260
+2026-12-14 23:32:47  Joguei: CALL ($5)
+2026-12-14 23:32:53  Joguei: CHECK
+2026-12-14 23:33:05  Joguei: aposta/aumento de $30
+2026-12-14 23:33:22  Joguei: aposta/aumento de $80
+2026-12-14 23:33:27  Joguei: CALL ($80)
+2026-12-14 23:34:02  Joguei: FOLD
+2026-12-14 23:34:57  Joguei: CALL ($10)
+2026-12-14 23:35:00  Joguei: FOLD
+2026-12-14 23:35:59  Joguei: CALL ($25)
+2026-12-14 23:36:12  Joguei: aposta/aumento de $82
+2026-12-14 23:36:26  Joguei: aposta/aumento de $559
+2026-12-14 23:36:34  Joguei: CHECK
+2026-12-14 23:37:14  Joguei: CHECK
+2026-12-14 23:37:25  Joguei: aposta/aumento de $30
+2026-12-14 23:38:03  Joguei: CALL ($25)
+2026-12-14 23:38:14  Joguei: CHECK
+2026-12-14 23:38:22  Joguei: CHECK
+2026-12-14 23:38:31  Joguei: CHECK
+2026-12-14 23:39:17  Joguei: CALL ($10)
+2026-12-14 23:39:22  Joguei: FOLD
+2026-12-14 23:39:53  Joguei: CALL {$30)
+2026-12-14 23:40:00  Joguei: CALL ($20)
+2026-12-14 23:40:20  Joguei: aposta/aumento ~$190
+2026-12-14 23:40:35  Joguei: CHECK
+2026-12-14 23:41:28  Joguei: CALL ($10)
+2026-12-14 23:41:37  Joguei: FOLD
+2026-12-14 23:42:46  Joguei: CALL ($10)
+2026-12-14 23:43:02  Joguei: CHECK
+2026-12-14 23:43:15  Joguei: FOLD
+2026-12-14 23:43:54  Joguei: aposta/aumento de $55
+2026-12-14 23:44:14  Joguei: aposta/aumento de $110
+2026-12-14 23:44:35  Joguei: CALL ($95)
+2026-12-14 23:44:42  Joguei: CHECK
+2026-12-14 23:45:24  Joguei: CALL ($25)
+2026-12-14 23:45:34  Joguei: aposta/aumento de $150
+2026-12-14 23:46:43  Joguei: CALL ($10)
+2026-12-14 23:47:01  Joguei: FOLD
+2026-12-14 23:47:55  Joguei: CALL ($10)
+2026-12-14 23:48:08  Joguei: FOLD
+2026-12-14 23:49:14  Joguei: CALL ($10)
+2026-12-14 23:49:23  Joguei: FOLD
+2026-12-14 23:50:18  Joguei: aposta/aumento de $40
+2026-12-14 23:50:29  Joguei: CHECK
+2026-12-14 23:50:37  Joguei: CHECK
+2026-12-14 23:50:52  Joguei: CHECK
+2026-12-14 23:51:38  Joguei: CHECK
+2026-12-14 23:51:50  Joguei: aposta/aumento de $20
+2026-12-14 23:52:04  Joguei: aposta/aumento de $50
+2026-12-14 23:52:12  Joguei: CHECK
+2026-12-14 23:52:55  Joguei: aposta/aumento de $18
+2026-12-14 23:53:10  Joguei: aposta/aumento de $59
+2026-12-14 23:53:25  Joguei: aposta/aumento ~$280
+2026-12-14 23:53:41  Joguei: aposta/aumento de $504
+2026-12-14 23:54:26  Joguei: CALL ($10)
+2026-12-14 23:54:39  Joguei: CALL ($40)
+2026-12-14 23:54:50  Joguei: CALL ($70)
+2026-12-14 23:55:02  Joguei: CHECK
+2026-12-14 23:55:44  Joguei: aposta/aumento ~$40
+2026-12-14 23:56:02  Joguei: aposta/aumento ~$110
+2026-12-14 23:56:15  Joguei: aposta/aumento ~$305
+2026-12-14 23:56:35  Joguei: aposta/aumento ~$930
+2026-12-14 23:57:10  Joguei: CALL ($10)
+2026-12-14 23:57:20  Joguei: CHECK
+2026-12-14 23:57:28  Joguei: CHECK
+2026-12-14 23:57:35  Joguei: CHECK
+2026-12-14 23:58:15  Joguei: CALL ($10)
+2026-12-14 23:58:26  Joguei: CHECK
+2026-12-14 23:58:39  Joguei: CHECK
+2026-12-14 23:58:49  Joguei: CHECK
+2026-12-14 23:59:42  Joguei: CHECK
+2026-12-14 23:59:49  Joguei: CHECK
+2026-12-15 00:00:04  Joguei: aposta/aumento de $50
+2026-12-15 00:00:18  Joguei: aposta/aumento de $150
+2026-12-15 00:01:03  Joguei: CALL ($5)
+2026-12-15 00:01:09  Joguei: CHECK
+2026-12-15 00:01:20  Joguei: CHECK
+2026-12-15 00:01:27  Joguei: FOLD
+2026-12-15 00:01:59  Joguei: CALL ($10)
+2026-12-15 00:02:12  Joguei: CHECK
+2026-12-15 00:02:21  Joguei: CHECK
+2026-12-15 00:02:29  Joguei: CHECK
+2026-12-15 12:01:29  Joguei: CALL ($100)
+2026-12-15 12:01:36  Joguei: FOLD
+2026-12-15 12:40:37  Não consegui jogar (o painel de aumento estava aberto; fechei). Jogue você desta vez.
+2026-12-15 12:45:35  Joguei: FOLD

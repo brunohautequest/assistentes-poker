@@ -1,0 +1,21 @@
+# segredo: chave do Claude
+prominence/chave_claude.txt
+*.key
+.env
+
+# dados grandes (gravações, prints, diagnósticos, buscas na memória)
+gravacoes/
+prominence/gravacoes/
+capturas/
+diagnostico/
+prominence/busca_memoria/
+prominence/comparacao/
+prominence/observacao_memoria.jsonl
+prominence/memoria_candidatos.json
+prominence/nome_achados.json
+
+# arquivos do Python e do sistema
+__pycache__/
+*.pyc
+*.log
+.claude/settings.local.json

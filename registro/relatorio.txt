@@ -1,0 +1,77 @@
+SEUS RESULTADOS
+  107 mãos, +782 fichas (+78 big blinds, +73 BB por 100 mãos)
+
+Por posição:
+  blinds               45 mãos     +1247 fichas      +277 BB por 100 mãos
+  tarde                34 mãos      -835 fichas      -246 BB por 100 mãos
+  meio                 17 mãos      +410 fichas      +241 BB por 100 mãos
+  cedo                 11 mãos       -40 fichas       -36 BB por 100 mãos
+Pela sua decisão antes do flop:
+  (sem ação lida)      34 mãos      +280 fichas       +82 BB por 100 mãos
+  FOLD                 30 mãos       -50 fichas       -17 BB por 100 mãos
+  CALL                 30 mãos      -283 fichas       -94 BB por 100 mãos
+  RAISE                11 mãos       -90 fichas       -82 BB por 100 mãos
+  ALL                   2 mãos      +925 fichas     +4625 BB por 100 mãos
+Seguiu a sugestão do assistente?
+  sim                  65 mãos     +1067 fichas      +164 BB por 100 mãos
+  sem sugestão lida    32 mãos      -120 fichas       -38 BB por 100 mãos
+  não                   6 mãos       -20 fichas       -33 BB por 100 mãos
+  parcial               4 mãos      -145 fichas      -362 BB por 100 mãos
+Modo de poucas fichas (all-in ou desiste):
+  não                 103 mãos      +157 fichas       +15 BB por 100 mãos
+  sim                   4 mãos      +625 fichas     +1562 BB por 100 mãos
+Maiores ganhos: 4h Ah (+870), 7s Qs (+860), 7c Jc (+540)
+Maiores perdas: 5s Th (-700), Kd Jd (-540), 8c As (-313)
+
+=============================================================================
+ESTILO DE CADA JOGADOR
+
+Jogador        Bot   Mãos   Joga  Aumenta  Agressivo  Desiste  Blefes  Estilo
+-----------------------------------------------------------------------------
+ARAME          sim     43    87%      38%        12%      19%       0  paga muito (raramente desiste e quase não aposta)
+CAP            sim     41    86%      36%        19%      17%       1  paga muito (raramente desiste e quase não aposta)
+CLYDE          sim     18    87%      40%        25%      17%       0  paga muito (raramente desiste e quase não aposta)
+GRAGGLE        sim     16    79%      36%         5%      19%       0  poucos dados (faltam 1 mãos)
+LOCKE          sim     20    87%      33%        12%      15%       0  paga muito (raramente desiste e quase não aposta)
+MALLOW         sim     13    92%      25%         6%      31%       0  poucos dados (faltam 3 mãos)
+NELLY          sim     76    75%      39%        11%      33%       0  paga muito (raramente desiste e quase não aposta)
+PHIBI          sim     32    72%      36%         3%      28%       0  paga muito (raramente desiste e quase não aposta)
+RENWILL        sim     19    79%      63%         4%      32%       0  paga muito (raramente desiste e quase não aposta)
+SIO            sim      1     0%       0%         0%     100%       0  poucos dados (faltam 14 mãos)
+URDIM          sim     15    86%      43%        21%      27%       0  poucos dados (faltam 1 mãos)
+(você)         não     98    57%      16%        60%      70%       0  agressivo (joga muitas mãos e aposta muito)
+CRAGGIE        não      2     0%       0%        50%       0%       0  poucos dados (faltam 15 mãos)
+DOGGO          não      9    57%       0%        20%      67%       0  poucos dados (faltam 8 mãos)
+GABRIEL        não      3   100%       0%         0%       0%       0  poucos dados (faltam 13 mãos)
+NAOEOBRUNO     não      2     0%       0%         0%     100%       0  poucos dados (faltam 15 mãos)
+TAGDIM         não     36    96%       8%         9%      44%       0  paga muito (raramente desiste e quase não aposta)
+
+Joga = em quantas mãos entra antes do flop por vontade própria (sem contar os blinds).
+Aumenta = em quantas mãos aumenta antes do flop. Agressivo = depois do flop, quantas das
+ações são apostas/aumentos. Blefes = vezes que apostou e no fim mostrou só carta alta.
+
+CONCLUSÃO: até agora os bots parecem jogar do mesmo jeito (as diferenças cabem no acaso). Com mais mãos registradas a comparação fica mais segura.
+
+=============================================================================
+COMO CADA UM REAGE QUANDO ALGUÉM AUMENTA ANTES DO FLOP
+Jogador        Bot   Vezes  Desiste   Paga  Re-aumenta
+NELLY          sim      31       3%    58%         39%
+ARAME          sim      25       4%    52%         44%
+CAP            sim      25       4%    60%         36%
+RENWILL        sim      12       8%    67%         25%
+LOCKE          sim      10       0%    80%         20%
+PHIBI          sim       9      33%    22%         44%
+MALLOW         sim       9       0%    67%         33%
+CLYDE          sim       9       0%    56%         44%
+GRAGGLE        sim       8      12%    62%         25%
+URDIM          sim       7       0%    43%         57%
+(você)         não      26      73%    19%          8%
+TAGDIM         não       7      14%    86%          0%
+DOGGO          não       4      50%    50%          0%
+
+SEUS ROUBOS DE BLINDS: 11 tentativas, 6 levaram re-aumento, resultado +535 fichas.
+
+O QUE OS DADOS ESTÃO DIZENDO:
+- Os bots re-aumentam muito quando alguém aumenta (37% das vezes). Aumentar com mão fraca para roubar os blinds tende a sair caro; e os aumentos deles não indicam mão tão forte, então vale pagar mais com mãos boas.
+- Os bots quase não desistem diante de aumento (6%). Blefe pouco contra eles e aposte alto quando tiver mão boa.
+- Seus roubos de blinds levam re-aumento em 55% das vezes: vale roubar só com mãos melhores.

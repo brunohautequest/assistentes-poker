@@ -1,0 +1,240 @@
+mao,momento,cartas,posicao,poucas_fichas,big_blind,fichas_inicio,fichas_fim,resultado,suas_acoes,sugestoes,seguiu,mesa
+2,2026-12-14 12:56:46,2d 4s,tarde,não,10,1000,1000,0,preflop:FOLD,,-,
+4,2026-12-14 12:57:23,Ks Qd,tarde,não,10,1000,930,-70,preflop:RAISE; preflop:RAISE 30; preflop:CALL 70; preflop:FOLD; river:FOLD,,-,Qc 2s 9d Qs 2h
+5,2026-12-14 12:58:21,Ac Tc,blinds,não,10,930,890,-40,preflop:RAISE 40; river:CHECK; river:FOLD,river:CHECK,sim,Kh 6d 3d 2d 2s
+6,2026-12-14 12:59:32,6s 7h,blinds,não,10,890,885,-5,preflop:FOLD; flop:FOLD,,-,Jc 6d 2h Ks 3h
+7,2026-12-14 13:00:28,Kh Td,tarde,não,10,885,805,-80,preflop:RAISE 20; preflop:CALL 40; river:FOLD,preflop:RAISE; turn:CHECK; river:FOLD,sim,7d Ah 5d Jc 4h
+8,2026-12-14 13:01:42,Jd 9c,tarde,não,10,805,780,-25,preflop:RAISE 25; preflop:FOLD; river:FOLD,,-,Tc 8h Ac 9s Qh
+9,2026-12-14 13:03:07,Kh 6c,meio,não,10,780,770,-10,turn:FOLD; river:FOLD,preflop:FOLD,-,5h 7d 3s 4s Qd
+10,2026-12-14 13:04:00,9d Jd,blinds,não,10,770,740,-30,preflop:CALL 30; preflop:FOLD; flop:FOLD; river:FOLD,preflop:CALL,sim,4c 8s As 2d Qd
+11,2026-12-14 13:04:52,9h 7h,tarde,não,10,740,715,-25,preflop:RAISE 25; preflop:FOLD,preflop:RAISE,sim,7s Td 4h Kh 2c
+12,2026-12-14 13:06:07,Js 5h,meio,não,10,715,705,-10,preflop:FOLD; river:FOLD,preflop:FOLD,sim,Qs 9h 7h 7c 8c
+13,2026-12-14 13:06:56,Th 6d,blinds,não,10,705,690,-15,,preflop:FOLD,-,
+15,2026-12-14 13:07:27,2h Td,blinds,não,10,690,690,0,,,-,
+16,2026-12-14 13:07:58,5c 3c,tarde,não,10,690,690,0,preflop:FOLD; river:FOLD,preflop:FOLD,sim,4s 2d Ks 4c Ac
+17,2026-12-14 13:09:15,7s Ts,meio,não,10,690,690,0,preflop:FOLD; river:FOLD,,-,5d 2s 9c 9s 6h
+18,2026-12-14 13:10:35,8d Jc,cedo,não,10,690,690,0,preflop:FOLD; turn:FOLD,preflop:FOLD,sim,Td As 2d 7h 2s
+19,2026-12-14 13:11:57,Qc Ks,cedo,não,10,690,680,-10,preflop:CALL 10; preflop:FOLD; turn:FOLD; river:FOLD; flop:FOLD; river:FOLD,preflop:CALL,sim,Kh 8h Qs 9s Qd
+22,2026-12-14 13:14:42,Qd 5d,blinds,não,10,645,640,-5,preflop:FOLD,preflop:FOLD,sim,3s Qh Jh Ad Qs
+23,2026-12-14 13:16:25,7h 4c,tarde,não,10,640,640,0,preflop:FOLD,preflop:FOLD,sim,Ad Qd 8c 3d Qh
+24,2026-12-14 13:17:58,Ts Ks,tarde,não,10,640,640,0,preflop:FOLD,preflop:RAISE,não,Ad As 4c 7c Kh
+29,2026-12-14 13:21:30,7c Ah,cedo,não,10,640,640,0,,preflop:FOLD,-,
+31,2026-12-14 13:23:09,3h As,cedo,não,10,640,640,0,preflop:FOLD,preflop:FOLD,sim,5d 2c Kc Qh 7h
+32,2026-12-14 13:24:44,Ac 4c,blinds,não,10,640,630,-10,preflop:FOLD,preflop:CALL,não,6d Kh 6s Jc 3d
+34,2026-12-14 13:28:11,5c Th,blinds,não,10,625,625,0,,,-,
+35,2026-12-14 13:28:18,Jc 8h,tarde,não,10,625,625,0,preflop:FOLD,preflop:FOLD,sim,Ad Kd 9s Td 2c
+36,2026-12-14 13:29:36,5c 2s,meio,não,10,625,625,0,preflop:FOLD,preflop:FOLD,sim,3c 2d 6c 5s 3d
+37,2026-12-14 13:31:16,Ac 5c,meio,não,10,625,625,0,preflop:FOLD,preflop:CALL,não,Kc 7d 6c 6d 2d
+38,2026-12-14 13:32:53,5h 3h,cedo,não,10,625,625,0,preflop:FOLD,preflop:FOLD,sim,As Jd Jh 6h 2s
+39,2026-12-14 13:34:20,7c 4h,blinds,não,10,625,620,-5,preflop:FOLD,preflop:FOLD,sim,Th Kc 8d 8h
+40,2026-12-14 13:35:35,9c 4h,tarde,não,10,620,620,0,preflop:FOLD,preflop:FOLD,sim,6h 6d 9h Qc Ah
+41,2026-12-14 13:37:01,Jh Ad,tarde,não,10,620,620,0,preflop:FOLD,preflop:CALL,não,5c Td Ac 7h
+42,2026-12-14 13:38:19,2h Jc,cedo,não,10,620,620,0,preflop:FOLD,preflop:FOLD,sim,8d 6d 2s 6c 9s
+45,2026-12-14 13:43:27,7s 8c,blinds,não,10,610,605,-5,preflop:FOLD,preflop:FOLD,sim,6h 9h Ad 3h Th
+46,2026-12-14 13:44:54,4c 3s,tarde,não,10,605,605,0,preflop:FOLD,preflop:FOLD,sim,3d As Qh Ah Qd
+47,2026-12-14 13:45:53,3h Ks,tarde,não,10,605,605,0,preflop:FOLD,preflop:FOLD,sim,3s Qc As 2h 5c
+48,2026-12-14 13:47:07,7h 9c,meio,não,10,605,605,0,preflop:FOLD,preflop:FOLD,sim,7c 2d 5s 9d 3d
+49,2026-12-14 13:48:16,Qc Tc,blinds,não,10,605,575,-30,preflop:CALL 30; preflop:FOLD,preflop:CALL,sim,
+51,2026-12-14 13:48:56,5h Th,tarde,não,10,575,575,0,preflop:FOLD,preflop:FOLD,sim,As 7s Ts Qh 8h
+52,2026-12-14 13:49:44,8d 2d,blinds,não,10,575,560,-15,,preflop:FOLD,-,
+54,2026-12-14 13:50:15,3d 2h,blinds,não,10,560,560,0,,preflop:FOLD,-,
+55,2026-12-14 13:50:45,Kh 7h,blinds,não,10,560,550,-10,preflop:FOLD,preflop:FOLD,sim,6s 3d 3c 4d 9d
+56,2026-12-14 13:51:41,5d Kd,meio,não,10,550,550,0,preflop:FOLD,preflop:FOLD,sim,3c 3h 3d 9c 4d
+57,2026-12-14 13:52:45,Th 3h,cedo,não,10,550,550,0,preflop:FOLD,preflop:FOLD,sim,Jc 6c 8h 6s Ks
+60,2026-12-14 15:28:45,5h Kh,tarde,não,10,1000,1000,0,turn:FOLD,preflop:FOLD,-,8d 7h Td 2h 8s
+61,2026-12-14 15:30:00,Kd Jd,tarde,não,10,1000,460,-540,preflop:RAISE 48; preflop:RAISE 316; preflop:ALL IN 1000; river:FOLD,preflop:RAISE,sim,Qd 8c Qh Tc 3c
+62,2026-12-14 15:31:33,6h 7s,meio,não,10,460,460,0,preflop:FOLD,preflop:FOLD,sim,Ac 3h 4h 2s Qd
+63,2026-12-14 15:32:41,5s 2c,cedo,não,10,460,460,0,preflop:FOLD,preflop:FOLD,sim,Jc 9h Ah 9d 9c
+64,2026-12-14 15:33:40,2c Qh,blinds,não,10,460,660,200,flop:BET 50; turn:CHECK; river:CHECK,preflop:CHECK; flop:BET; turn:BET; river:BET,parcial,Qc Ah 7c Td 2d
+65,2026-12-14 15:35:50,Js 3d,blinds,não,10,660,657,-3,,,-,
+66,2026-12-14 15:35:51,Jd 3d,blinds,não,10,657,660,3,,,-,
+69,2026-12-14 22:41:27,5d Kc,tarde,não,10,1000,1000,0,,preflop:CALL,-,
+70,2026-12-14 22:41:32,5d Kc,tarde,não,10,1000,990,-10,preflop:CALL 10; preflop:FOLD,preflop:CALL,sim,3c Qh 7s 4c Jc
+71,2026-12-14 22:42:31,7h Jd,meio,não,10,990,980,-10,preflop:CALL 10; preflop:FOLD,preflop:CALL,sim,Ks 6s 4h 2h 8c
+73,2026-12-14 22:43:26,4d 5d,blinds,não,10,980,1025,45,preflop:CALL 10; flop:BET 25,preflop:CALL; flop:BET; turn:BET,sim,5s 8d 3d Jh
+74,2026-12-14 22:44:24,As Ts,blinds,não,10,1025,1055,30,preflop:CALL 10; flop:ALL IN 1015,preflop:CALL; flop:BET,sim,8s Qs 9d
+75,2026-12-14 22:45:10,Td 5s,tarde,não,10,1055,1045,-10,preflop:CALL 10; turn:FOLD,preflop:CALL,sim,8c Jd 2h 8d 2c
+76,2026-12-14 22:46:04,Ac 3c,tarde,não,10,1045,1035,-10,preflop:CALL; river:FOLD,preflop:RAISE,não,Ts Qd Jh 5d 7s
+77,2026-12-14 22:47:13,3h 2s,cedo,não,10,1035,1025,-10,flop:FOLD,preflop:FOLD,-,7s 7d 5h Tc 9d
+78,2026-12-14 22:48:29,5s Th,blinds,não,10,1025,325,-700,turn:BET 100; river:BET 560,preflop:CALL; flop:BET; turn:BET; river:BET,sim,7c Qc Ts 4s 2h
+79,2026-12-14 22:49:50,9h Jc,tarde,sim,10,325,25,-300,preflop:CALL,preflop:CALL; flop:CALL,sim,9d Ad Jd 3d As
+80,2026-12-14 22:50:44,Qd 2c,meio,sim,10,25,25,0,,preflop:CALL,-,
+82,2026-12-14 22:50:50,Qd 2c,meio,sim,10,25,80,55,preflop:ALL IN 25,,-,As 8d 3c 4h Ts
+84,2026-12-14 22:54:17,5s Ts,tarde,não,10,195,195,0,,,-,
+85,2026-12-14 22:54:24,Kc Qd,meio,não,10,195,440,245,preflop:RAISE 50; flop:ALL IN 145,preflop:RAISE; flop:BET,sim,Qh 4c 7c Jc 2c
+86,2026-12-14 22:55:50,7c 4d,blinds,não,10,440,430,-10,,,-,
+87,2026-12-14 22:55:51,7d 4d,blinds,não,10,430,430,0,,,-,
+88,2026-12-14 22:55:52,7c 4d,blinds,não,10,430,130,-300,flop:CHECK; turn:BET 45,flop:BET; turn:BET; river:BET; preflop:RAISE,parcial,4h Js Kc Kh Ts
+89,2026-12-14 22:57:11,4h Ah,blinds,sim,10,130,1000,870,preflop:ALL IN 130,preflop:ALL IN,sim,7d 8h 5c 5d Jh
+91,2026-12-14 23:06:22,8h Tc,tarde,não,10,1000,1000,0,preflop:FOLD,preflop:CALL,não,
+93,2026-12-14 23:07:27,6s Qc,tarde,não,10,1000,995,-5,,preflop:CALL,-,
+94,2026-12-14 23:07:54,6d Qc,blinds,não,10,995,990,-5,,,-,
+95,2026-12-14 23:07:55,6s Qc,blinds,não,10,990,990,0,turn:FOLD,preflop:FOLD,-,2c Tc Ad 8c 7h
+96,2026-12-14 23:09:18,Kc 9d,blinds,não,10,990,1095,105,flop:BET 40; turn:BET 160,preflop:CHECK; flop:BET; turn:BET,sim,9c 3s Kd 7h
+97,2026-12-14 23:10:25,Ks 6c,blinds,não,10,1095,1090,-5,preflop:CALL 10; flop:CHECK; river:CHECK; river:FOLD,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,5s 7c Jh 3s 8s
+98,2026-12-14 23:11:29,9c 7c,tarde,não,10,1090,1120,30,preflop:CALL; flop:BET 40,preflop:CALL; flop:BET,sim,2s 9d Kc
+99,2026-12-14 23:12:22,5s 7h,meio,não,10,1120,1110,-10,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK; river:FOLD,preflop:CALL; river:BET,parcial,7c 3d 2d Jc 9c
+100,2026-12-14 23:14:18,8c 8d,blinds,não,10,1110,1185,75,preflop:RAISE 65,preflop:RAISE; flop:BET,sim,2s 9d Ad
+101,2026-12-14 23:15:29,7s Qs,blinds,não,10,1185,2045,860,preflop:CALL; flop:BET 40; turn:BET 200,preflop:CALL; flop:BET; turn:BET,sim,8s Qh Jc 7d 7c
+102,2026-12-14 23:16:42,Js 8d,tarde,não,10,2045,2065,20,preflop:CALL 10; river:BET 25,preflop:CALL; flop:CHECK; turn:CHECK; river:BET,sim,4h Ac 3d 2h Jd
+103,2026-12-14 23:17:56,8d Ah,meio,não,10,2065,2095,30,preflop:CALL; flop:BET 30,preflop:CALL; flop:BET,sim,2s 2d 5h
+104,2026-12-14 23:18:53,Qh 5h,blinds,não,10,2095,2115,20,flop:BET 25,preflop:CHECK; flop:BET,sim,Jc Qd Th
+105,2026-12-14 23:19:44,6c 5c,blinds,não,10,2115,2160,45,preflop:RAISE 45,preflop:RAISE; flop:BET,sim,2c 5h 9d
+106,2026-12-14 23:20:36,5c 3h,blinds,não,10,2160,2155,-5,turn:FOLD,preflop:FOLD,-,5h 4s 6s 2d 7s
+107,2026-12-14 23:22:14,7c Js,tarde,não,10,2155,2025,-130,preflop:CALL; flop:BET 30; turn:BET 90,preflop:CALL; flop:BET; turn:BET,sim,Ad Jc 7s
+108,2026-12-14 23:22:55,7c Jc,tarde,não,10,2025,2565,540,river:BET 270,river:BET,sim,Ad Jc 7s 9h Qd
+109,2026-12-14 23:23:39,2h 2c,tarde,não,10,2565,2610,45,preflop:RAISE 40; flop:BET,preflop:RAISE; flop:BET,sim,2s Kc Th
+110,2026-12-14 23:24:15,2h 2s,tarde,não,10,2610,2610,0,,,-,
+111,2026-12-14 23:24:24,Jd 3c,meio,não,10,2610,2600,-10,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK; river:FOLD,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,Qc Qd 6c Ah 4s
+112,2026-12-14 23:25:38,3s 9c,blinds,não,10,2600,2600,0,,,-,
+113,2026-12-14 23:25:39,3d 9c,blinds,não,10,2600,2600,0,,,-,
+114,2026-12-14 23:25:40,3s 9c,blinds,não,10,2600,3060,460,flop:BET 40; turn:BET 90,preflop:CHECK; flop:BET; turn:BET; river:BET,sim,5c 9s 5s Ad 4h
+115,2026-12-14 23:27:27,9h Ac,blinds,não,10,3060,3025,-35,preflop:CALL; flop:CHECK; turn:BET 25; river:FOLD,preflop:CALL; flop:CHECK; turn:BET; river:CHECK,parcial,2s 4s 7c 2c Qs
+116,2026-12-14 23:28:39,Td 8h,tarde,não,10,3025,3015,-10,preflop:CALL; river:FOLD,preflop:CALL; flop:CHECK; turn:CHECK; river:FOLD,sim,Ah 5s Jh Kh Jc
+117,2026-12-14 23:29:49,5c 4d,tarde,não,10,3015,3005,-10,preflop:CALL 10; turn:FOLD,preflop:CALL,sim,Ts 8s 9s Js 3s
+118,2026-12-14 23:30:58,4d 2s,meio,não,10,3005,3145,140,preflop:CALL; flop:BET 30; turn:BET 80; river:BET 260,preflop:CALL; flop:BET; turn:BET; river:BET,sim,Qd 4s 3d Kc 4h
+119,2026-12-14 23:32:41,4h 6c,blinds,não,10,3145,2945,-200,preflop:CALL; flop:CHECK; turn:BET 30; river:BET 80,preflop:CALL; flop:CHECK; turn:BET; river:BET,sim,5d 2d 5s 4s 9d
+120,2026-12-14 23:33:58,9c 7s,blinds,não,10,2945,2945,0,river:FOLD,preflop:FOLD,-,5c Jd 3h 6s 2h
+121,2026-12-14 23:34:53,6c 2h,meio,não,10,2945,2935,-10,preflop:CALL 10; flop:FOLD,preflop:CALL,sim,Jd Kh Jc 5s 6s
+122,2026-12-14 23:35:50,8c As,blinds,não,10,2935,2925,-10,,,-,
+123,2026-12-14 23:35:51,8d As,blinds,não,10,2925,2935,10,,,-,
+123,2026-12-14 23:35:56,8c As,blinds,não,10,2935,2622,-313,preflop:CALL 35; flop:BET 82; turn:BET 196; river:CHECK,preflop:CALL; flop:BET; turn:BET; river:CHECK,sim,6d 4c 6c 3c 9s
+124,2026-12-14 23:37:07,3s 7h,blinds,não,10,2622,2652,30,flop:BET 30,preflop:CHECK; flop:BET,sim,Kc As 7s
+125,2026-12-14 23:37:57,Jd 9d,blinds,não,10,2652,2622,-30,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK; river:FOLD,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,5c 7d 4s 4h Kd
+126,2026-12-14 23:39:13,3d 7s,tarde,não,10,2622,2612,-10,preflop:CALL,preflop:CALL,sim,
+128,2026-12-14 23:39:48,9c Kc,tarde,não,10,2612,2377,-235,preflop:CALL; flop:BET 185; river:FOLD,preflop:CALL; flop:BET; turn:CHECK,sim,Jh 3c Qs 8s Ah
+129,2026-12-14 23:41:22,5h 2d,cedo,não,10,2377,2367,-10,preflop:CALL; river:FOLD,preflop:CALL,sim,5d Qd 6c Qc As
+130,2026-12-14 23:42:43,Kh 6s,cedo,não,10,2367,2357,-10,preflop:CALL; flop:CHECK; turn:FOLD,preflop:CALL; flop:CHECK; turn:FOLD,sim,Qs 7d Qc 9c
+131,2026-12-14 23:43:43,Qd Ks,blinds,não,10,2357,2637,280,preflop:RAISE 65; flop:BET 110,preflop:RAISE; flop:BET; turn:CALL; river:CHECK,sim,7c 4d 4s 7d Ts
+132,2026-12-14 23:45:12,Th 9c,blinds,não,10,2637,2757,120,preflop:CALL 30; flop:BET 150,preflop:CALL; flop:BET,sim,Jc 5d Td
+133,2026-12-14 23:46:06,6s 2c,tarde,não,10,2757,2747,-10,preflop:CALL; river:FOLD,preflop:CALL; flop:FOLD,sim,Qh Ac Td Th Ts
+134,2026-12-14 23:47:49,Qd 4s,tarde,não,10,2747,2737,-10,preflop:CALL 10; river:FOLD,preflop:CALL,sim,Qc 5h 8h 5c Ac
+135,2026-12-14 23:49:09,8s Th,meio,não,10,2737,2727,-10,preflop:CALL; river:FOLD,preflop:CALL,sim,As 3h 2c Ac 9s
+136,2026-12-14 23:50:11,5d 6d,cedo,não,10,2727,2729,2,preflop:RAISE 40; flop:CHECK; turn:CHECK; river:CHECK,preflop:RAISE; flop:CHECK; turn:CHECK; river:CHECK,sim,Qh 9h Th Ah 5h
+137,2026-12-14 23:51:28,8d 5h,blinds,não,10,2729,2809,80,flop:BET 20,preflop:CHECK; flop:BET; turn:BET; river:CHECK,sim,Jh 4s 5s 7s 3h
+138,2026-12-14 23:52:41,4h 4s,blinds,não,10,2809,3509,700,preflop:RAISE 23; flop:BET 59; turn:BET 247,preflop:RAISE; flop:BET; turn:BET; river:BET,sim,2h 2s Kd 2d 5d
+139,2026-12-14 23:54:21,9c 2c,tarde,não,10,3509,3389,-120,preflop:CALL,preflop:CALL; flop:CALL; turn:CALL; river:CHECK,sim,8s 2s 6c 3d 7c
+140,2026-12-14 23:55:35,9c 9s,tarde,não,10,3389,4325,936,preflop:RAISE 28; flop:BET 96; turn:BET 314,preflop:RAISE; flop:BET; turn:BET; river:BET,sim,Kh Js 9h 6s 4s
+141,2026-12-14 23:57:05,2s Qs,cedo,não,10,4325,4315,-10,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK; river:FOLD,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,8h 4c 8c 4h 6h
+142,2026-12-14 23:58:12,5h Jh,cedo,não,10,4315,4305,-10,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK; river:FOLD,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,9d Kd 3h Ks Qd
+143,2026-12-14 23:59:35,Js 8s,blinds,não,10,4305,4095,-210,flop:CHECK; turn:BET 50,preflop:CHECK; flop:CHECK; turn:BET; river:BET,sim,2s 3h 6d Jc Qh
+144,2026-12-15 00:00:53,8c Qs,blinds,não,10,4095,4085,-10,preflop:CALL; flop:CHECK; turn:CHECK; turn:FOLD,preflop:CALL; flop:CHECK; turn:CHECK,sim,2d 3h 4d 2h
+145,2026-12-15 00:01:54,3s 9h,tarde,não,10,4085,4075,-10,preflop:CALL; river:FOLD,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,parcial,5d 2d 6c Ac 3d
+146,2026-12-15 00:03:07,Tc 3h,tarde,não,10,4075,4075,0,,preflop:CALL,-,
+147,2026-12-15 00:03:20,Tc 3h,tarde,não,10,4075,4075,0,,preflop:CALL,-,
+152,2026-12-15 10:35:01,5d 8c,blinds,não,10,990,970,-20,preflop:CALL 20; flop:CHECK; turn:FOLD,preflop:CALL; flop:CHECK; turn:FOLD,sim,6c 7h Td Kc Kd
+153,2026-12-15 10:36:29,3d 9d,blinds,não,10,970,965,-5,preflop:FOLD,preflop:FOLD,sim,8d Th 3s 5c Kd
+154,2026-12-15 10:37:26,5c 2c,tarde,não,10,965,935,-30,preflop:CALL 30; flop:FOLD,preflop:CALL; flop:FOLD,sim,Qd Ah 7d Th Td
+155,2026-12-15 10:38:34,As 3s,tarde,não,10,935,925,-10,preflop:CALL 10; flop:CHECK; turn:CHECK; river:CHECK,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,9c Tc 9d 4h 7h
+156,2026-12-15 10:39:33,3s 4c,meio,não,10,925,915,-10,preflop:CALL 10; flop:FOLD,preflop:CALL; flop:FOLD,sim,Qd Jc 5h
+157,2026-12-15 10:40:24,As 9s,cedo,não,10,915,895,-20,preflop:CALL 10; flop:CHECK; turn:CHECK; river:CHECK; river:FOLD,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,Th 6c 3c Jc Tc
+158,2026-12-15 10:41:46,4d 7c,blinds,não,10,895,1035,140,flop:BET 30,preflop:CHECK; flop:BET; turn:BET; river:BET,sim,As 7d 4h 3c 3s
+159,2026-12-15 10:43:06,3d 7c,blinds,não,10,1035,1030,-5,preflop:FOLD,preflop:FOLD,sim,2c Kh Jd 4c 2d
+160,2026-12-15 10:44:07,8s 9c,tarde,não,10,1030,1020,-10,preflop:CALL 10; river:FOLD,preflop:CALL,sim,As Jd 7c 4h Tc
+161,2026-12-15 10:45:08,4d 7c,tarde,não,10,1020,1020,0,preflop:FOLD,preflop:FOLD,sim,Ad 2d 5d Td 9c
+162,2026-12-15 10:46:06,8h Qd,meio,não,10,1020,1100,80,preflop:CALL 5; flop:RAISE 60; turn:BET 150,preflop:CALL; flop:RAISE; turn:BET,sim,8s Js 8d Kh 9c
+163,2026-12-15 10:47:25,Kh 2s,cedo,não,10,1100,1080,-20,flop:CHECK; flop:FOLD,preflop:CALL; flop:CHECK,sim,4d 4c 3h
+164,2026-12-15 10:48:16,9h 4h,blinds,não,10,1080,1070,-10,preflop:CALL 10; flop:CHECK; turn:CHECK; river:CHECK,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,7d Kh 8c 8s 3d
+165,2026-12-15 10:49:21,5d 6s,tarde,não,10,1070,1060,-10,preflop:CALL; preflop:FOLD,preflop:CALL,sim,9s 8c 9c Th Jh
+166,2026-12-15 10:50:35,As Kc,tarde,não,10,1060,728,-332,preflop:RAISE 40; preflop:RAISE 130; flop:BET 202,preflop:RAISE; flop:BET; turn:CHECK; river:CHECK,sim,9d 3h 5c 4d 4c
+167,2026-12-15 10:52:11,2h 7d,meio,não,10,728,708,-20,preflop:CALL 10; preflop:CALL 20; flop:FOLD,preflop:CALL; flop:FOLD,sim,5h Th 8s 8d Qd
+168,2026-12-15 10:53:21,Kd 5d,blinds,não,10,708,713,5,turn:CHECK,preflop:CHECK; flop:CHECK; turn:CHECK; river:CHECK,sim,Qd 9s As Qs 6d
+169,2026-12-15 10:54:31,6d 2c,blinds,não,10,713,703,-10,preflop:CALL 10; flop:CHECK; turn:CHECK; river:CHECK,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,As Kc Ah Jh 3s
+170,2026-12-15 10:55:39,Qs 7h,tarde,não,10,703,693,-10,preflop:CALL 10; river:FOLD,preflop:CALL; flop:CHECK; turn:CHECK; river:FOLD,sim,9c 8c 3h 4d 4s
+171,2026-12-15 10:56:49,7h 6c,tarde,não,10,693,683,-10,preflop:CALL 10; preflop:FOLD,preflop:CALL,sim,7c Qh Th Kd Ts
+172,2026-12-15 10:57:52,2h Qh,meio,não,10,683,673,-10,preflop:CALL 10; preflop:FOLD,preflop:CALL,sim,Qs Kc 3c Ac Qc
+174,2026-12-15 11:01:26,6d 4d,meio,não,10,1517,1000,-517,river:BET 384; preflop:RAISE 20; flop:BET 10; turn:BET 80; preflop:CALL 10; flop:BET 40; preflop:RAISE 20; preflop:RAISE 50; flop:BET 10; turn:BET 60; river:CHECK,,-,Ks Jd 4h 3c 5d
+175,2026-12-15 11:05:39,8s 4h,cedo,não,10,1000,1030,30,flop:BET 20; turn:BET 40,preflop:CHECK; flop:BET; turn:BET,sim,2s 2h 4d 6s
+176,2026-12-15 11:06:47,Ac Kh,blinds,não,10,1030,1110,80,preflop:CALL 10; flop:CHECK; turn:BET 30; turn:RAISE 210,preflop:RAISE; flop:CHECK; turn:BET,parcial,9s 4h 2d Kc
+177,2026-12-15 11:07:57,7h 9s,tarde,não,10,1110,1100,-10,preflop:CALL 10,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,4s Tc Ac 3d As
+178,2026-12-15 11:09:04,4c Qs,tarde,não,10,1100,1090,-10,preflop:CALL 10; flop:CHECK; turn:CHECK; river:CHECK,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,Jc 6s 2s 4h 6c
+179,2026-12-15 11:10:09,4c Ah,meio,não,10,1090,1080,-10,preflop:CALL 10; flop:CHECK; turn:CHECK; river:CHECK,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,Jc 4s 2h Qh Tc
+180,2026-12-15 11:11:32,2h 8h,blinds,não,10,1080,1070,-10,,preflop:FOLD,-,
+182,2026-12-15 11:12:07,6c 4c,blinds,não,10,1070,1060,-10,preflop:CALL 10; flop:CHECK; flop:FOLD,preflop:CALL; flop:CHECK,sim,Ah 4d 2d
+183,2026-12-15 11:13:03,2c 4h,tarde,não,10,1060,2125,1065,,preflop:CALL,-,2s Kd Ah Ac 5c
+184,2026-12-15 11:13:55,9c Ks,tarde,não,10,2125,10000,7875,preflop:FOLD,preflop:CALL,não,Qh 7d 3c 6h 2d
+185,2026-12-15 11:17:23,5c Ac,meio,não,10,10000,9900,-100,preflop:CALL 100; flop:FOLD,preflop:CALL; flop:FOLD,sim,Ks Qd 8d
+186,2026-12-15 11:18:21,7d 6d,blinds,não,100,9900,10500,600,preflop:RAISE 600,preflop:RAISE,sim,2c Qd 9d
+187,2026-12-15 11:19:23,Th 6c,blinds,não,100,10500,10400,-100,preflop:CALL 100; flop:CHECK; turn:CHECK; river:CHECK,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,3s Qs 9d 8c 2s
+188,2026-12-15 11:20:23,Qh 7d,tarde,não,100,10400,10400,0,preflop:FOLD,preflop:FOLD,sim,4h 9s 8d Tc Ad
+189,2026-12-15 11:21:22,7d Js,tarde,não,100,10400,10050,-350,preflop:CALL 100; flop:CHECK; turn:CHECK; river:CHECK; river:FOLD,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,7h 9c Tc 3h 3s
+190,2026-12-15 11:23:15,2c 3h,meio,não,100,10050,9950,-100,preflop:CALL 100; river:FOLD,preflop:CALL,sim,Kd 8d Qd 9d 4d
+191,2026-12-15 11:24:31,7c 6c,blinds,não,100,9950,13650,3700,flop:CHECK; turn:CALL 100; river:RAISE 1500,preflop:CHECK; flop:CHECK; turn:CALL; river:RAISE,sim,8c 4c 3d Th Kc
+192,2026-12-15 11:25:42,8s 2s,blinds,não,100,13650,13600,-50,preflop:FOLD,preflop:FOLD,sim,6d Qs 8h Ts 5d
+193,2026-12-15 11:26:32,3h 7s,tarde,não,100,13600,14300,700,preflop:CALL 200; flop:CALL 100; river:CALL 800,preflop:FOLD; flop:CALL; turn:CHECK; river:FOLD,parcial,Ad 3d Ah 9h 5c
+194,2026-12-15 11:27:54,7c 5c,tarde,não,100,14300,13800,-500,preflop:CALL 100; flop:CALL 400; turn:CHECK; river:CHECK,preflop:CALL; flop:FOLD; turn:CHECK; river:CHECK,parcial,Jd 9d Td 6c 2h
+195,2026-12-15 11:29:20,5d As,meio,não,100,13800,14400,600,preflop:CALL 100; preflop:CALL 200; flop:BET 800,preflop:CALL; flop:BET,sim,3d Ah Tc
+196,2026-12-15 11:30:34,2s 4c,blinds,não,100,14400,14200,-200,preflop:CALL 200; flop:CHECK; turn:CHECK; river:CHECK; river:FOLD,preflop:CALL; flop:CHECK; turn:CHECK; river:CHECK,sim,7d 4d Td Ac 6h
+197,2026-12-15 11:32:26,3c 8d,blinds,não,100,14200,19434,5234,preflop:CALL 100; flop:BET 242; turn:BET 700; river:BET 3; river:BET 3150,flop:BET; turn:BET; river:BET,sim,4c 8h Ts 5d 8s
+198,2026-12-15 11:34:11,5s Js,tarde,não,100,19434,19434,0,preflop:FOLD,preflop:FOLD,sim,8s 5d 5c
+199,2026-12-15 11:35:07,6h Ks,tarde,não,100,19434,20334,900,preflop:CALL 100; preflop:CALL 350; flop:BET 1200,flop:BET,sim,Td Kh 8s
+200,2026-12-15 11:36:09,8s 6s,meio,não,100,20334,20534,200,preflop:CALL 100; flop:BET 300,preflop:CALL; flop:BET,sim,3s Ah 6d
+201,2026-12-15 11:37:20,Ad 4h,blinds,não,100,20534,20584,50,,,-,
+202,2026-12-15 11:37:52,5c 7s,blinds,não,100,20584,20384,-200,preflop:CALL 100; flop:CHECK; turn:CHECK; river:BET 100,preflop:CALL; flop:CHECK; turn:CHECK; river:BET,sim,9h Js Jh 2d 6s
+203,2026-12-15 11:39:54,2h 5h,tarde,não,100,20384,20584,200,preflop:CALL 100; river:BET 100,flop:CHECK; turn:CHECK; river:BET,sim,Kc 8s Th Ts 7c
+204,2026-12-15 11:40:53,As 2s,tarde,não,100,20584,17726,-2858,preflop:RAISE 400; flop:CALL 2,preflop:RAISE; flop:CALL,sim,Jd 6s 2d 4s Qc
+205,2026-12-15 11:41:56,Ac 6c,meio,não,100,17726,26337,8611,preflop:RAISE 400; flop:BET; turn:BET 5,preflop:RAISE; flop:BET; turn:BET; river:BET,sim,Kc 8h As Kh Js
+206,2026-12-15 11:43:21,9c Kd,blinds,não,100,26337,26037,-300,flop:BET 200,preflop:CHECK; flop:BET; river:CHECK,sim,Jh 4h Td 2h 8d
+207,2026-12-15 11:44:33,As 8c,blinds,não,100,26037,19671,-6366,preflop:CALL 100; flop:BET 200; turn:CHECK,flop:BET; turn:CHECK,sim,Jc 5d 2c 9h 4h
+208,2026-12-15 11:46:03,5h 2h,tarde,não,100,19671,20271,600,preflop:CALL 100; flop:BET 300; river:BET 800,flop:BET; turn:CHECK; river:BET,sim,Jh 5c Td Ks Ts
+209,2026-12-15 11:47:06,3s 7d,tarde,não,100,20271,7839,-12432,preflop:CALL 200; flop:CALL 100; turn:CALL 500; river:CALL 1,preflop:FOLD; flop:CALL; turn:CALL; river:FOLD,parcial,8c 4h 2h 7c Js
+210,2026-12-15 11:48:44,9h 5d,meio,não,100,7839,8139,300,preflop:CALL 100; flop:BET 300,preflop:CALL; flop:BET,sim,9c 6s Td
+211,2026-12-15 11:49:44,Tc 5d,blinds,não,100,8139,8189,50,,,-,
+212,2026-12-15 11:50:14,9d Qd,blinds,não,100,8189,7189,-1000,preflop:CALL 500; flop:CHECK; flop:CALL 500; turn:CHECK; turn:FOLD,preflop:CALL; flop:CHECK; turn:CHECK,sim,Kh Ac 7c Tc
+213,2026-12-15 11:51:17,7s 2d,tarde,não,100,7189,7089,-100,preflop:CALL 100,turn:CHECK,-,Th 8h Qh Ac 9h
+214,2026-12-15 11:52:26,7s 6c,tarde,não,100,7089,5589,-1500,preflop:CALL 100; flop:BET 400; turn:BET,preflop:CALL; flop:BET; turn:BET; river:CHECK,sim,Jd 6d 3s Qd 3d
+215,2026-12-15 11:53:39,7c Kd,meio,não,100,5589,10000,4411,preflop:CALL 100; preflop:CALL 200; flop:CALL 400; turn:BET 2; river:ALL IN; preflop:ALL IN 38103,preflop:CALL; flop:CALL; turn:BET; river:BET,sim,9s Th 6c Ah 3s
+216,2026-12-15 11:56:22,2s 4c,blinds,não,100,10000,9700,-300,preflop:CALL 100; flop:CHECK; turn:CHECK; river:BET 200,flop:CHECK; turn:CHECK; river:BET,sim,6d Qd Ad 9d 6s
+217,2026-12-15 11:58:10,Kd 7s,tarde,não,100,9700,10000,300,preflop:CALL 100; turn:BET 300,turn:BET,sim,4c Qh As 7c
+218,2026-12-15 11:59:05,4c Qd,meio,não,100,10000,10400,400,preflop:CALL 100; flop:CHECK; turn:BET 500,turn:BET,sim,Kh 3d 6s Qh
+219,2026-12-15 12:00:06,9s 7c,meio,sim,100,10400,10300,-100,preflop:CALL 100; river:FOLD,preflop:CALL,sim,2c 4h 3s Kc Td
+220,2026-12-15 12:01:14,2c 6s,cedo,não,100,10300,10200,-100,preflop:CALL; flop:FOLD,preflop:CALL,sim,4c 2d Tc Td 7d
+221,2026-12-15 12:03:04,7h 9d,cedo,não,100,10200,10100,-100,preflop:CALL 100; turn:FOLD,preflop:CALL,sim,2s 5c 4d 8h 8c
+222,2026-12-15 12:04:35,Td Jd,blinds,não,100,10100,10000,-100,,preflop:RAISE,-,
+224,2026-12-15 12:05:12,4c Qc,blinds,não,100,10000,9950,-50,river:FOLD,preflop:FOLD,-,5h Kd 9h Ac 7h
+225,2026-12-15 12:06:58,Th As,tarde,não,100,9950,5288,-4662,preflop:CALL 300; flop:BET 700; turn:BET; river:BET 862; river:FOLD,flop:BET; turn:BET; river:BET,sim,4d Ks Kh 2h Qh
+226,2026-12-15 12:08:15,Tc 4c,tarde,não,100,5288,5288,0,preflop:FOLD,,-,Kh 8s 5h Ks Qh
+227,2026-12-15 12:09:38,Kc As,meio,não,100,5288,6488,1200,preflop:RAISE 400; flop:BET 200,preflop:RAISE; flop:BET,sim,9s 7c 2c
+228,2026-12-15 12:10:50,Ah Js,cedo,não,100,6488,13426,6938,preflop:RAISE 400; flop:BET 300; turn:ALL IN 4,preflop:RAISE; flop:BET; turn:BET,sim,Jh 4d Ts 3d 3c
+229,2026-12-15 12:12:08,Jd 3c,cedo,não,100,13426,12626,-800,preflop:CALL 100; preflop:CALL 800; flop:CHECK; turn:CHECK; river:FOLD,preflop:CALL; river:FOLD,sim,7s 8c 4s 9h 9s
+230,2026-12-15 12:14:09,Tc 6c,blinds,não,100,12626,11426,-1200,flop:CHECK; turn:CHECK; river:BET,preflop:CHECK; river:BET,sim,7d 4c 8h 4s Ts
+231,2026-12-15 12:15:58,Kh Qc,blinds,sim,100,11426,4752,-6674,preflop:RAISE 500; preflop:RAISE 2; preflop:RAISE 2300; flop:ALL IN,preflop:RAISE; flop:BET,sim,Th 7s Td Ks Ad
+232,2026-12-15 12:17:34,5h Tc,tarde,não,100,4752,4752,0,preflop:FOLD,,-,2h Qc 2s 6h 6s
+233,2026-12-15 12:18:56,Th 7h,tarde,não,100,4752,4652,-100,preflop:CALL 100; flop:FOLD,flop:FOLD,sim,Jd 6d As 4h 5d
+234,2026-12-15 12:20:30,4d 9s,meio,não,100,4652,4452,-200,preflop:CALL 100; flop:CHECK; turn:CHECK; turn:CALL 100; river:CHECK; river:FOLD,turn:CHECK; river:CHECK,sim,5d 7h 3s Tc Jd
+235,2026-12-15 12:23:02,5s 9d,cedo,não,100,4452,4352,-100,preflop:CALL 100; flop:CHECK; flop:FOLD,preflop:CALL; flop:CHECK,sim,Tc As 2c Kh Kd
+236,2026-12-15 12:24:38,6d 4d,cedo,não,100,4352,14848,10496,preflop:FOLD,preflop:CALL,não,4s Ah Kc 3h 5h
+237,2026-12-15 12:38:34,8h Js,tarde,não,100,14848,10000,-4848,preflop:CALL 100; preflop:CALL 400; flop:BET 600,,-,3s Kd 2d Jc
+241,2026-12-15 12:45:24,3c Kh,blinds,não,100,10000,9950,-50,turn:FOLD,preflop:FOLD,-,2d Qs 2c 2h Kc
+242,2026-12-15 12:46:52,Jd 8c,tarde,não,100,9950,9950,0,preflop:FOLD,preflop:FOLD,sim,Kd 9s 4s 6d 8d
+243,2026-12-15 12:48:29,Th 8h,tarde,não,100,9950,11000,1050,preflop:CALL 100; preflop:CALL 350; flop:BET 400; flop:BET 1400,preflop:CALL; flop:BET,sim,Tc 6d 2h
+244,2026-12-15 12:49:38,5d Kc,meio,não,100,11000,9900,-1100,preflop:CALL 100,preflop:CALL,sim,5d 9h Ah 8s
+246,2026-12-15 12:58:37,2s 8s,blinds,não,100,9900,10000,100,flop:RAISE 2000; turn:RAISE 5000,,-,3c 5s Ks Kh Ad
+247,2026-12-15 13:05:15,2d Qh,blinds,não,100,10000,9950,-50,river:FOLD,preflop:FOLD,-,3s 9d 9h Jc 2s
+248,2026-12-15 13:06:51,2d Qs,tarde,não,100,9950,9750,-200,preflop:CALL 100; flop:CALL 100,preflop:CALL; flop:CALL; turn:FOLD,sim,7d 6h 9d 5h
+249,2026-12-15 13:08:16,4d Kc,tarde,não,100,9750,9650,-100,preflop:CALL 100; flop:CHECK; turn:FOLD,preflop:CALL; flop:CHECK; turn:FOLD,sim,2d Ad Qh 6d
+250,2026-12-15 13:09:53,Js 6c,meio,não,100,9650,9381,-269,preflop:CALL 100; flop:CHECK; turn:CHECK; river:BET 169,preflop:CALL; turn:CHECK; river:BET,sim,Ad 8s 9h Ks 9d
+253,2026-12-15 13:13:40,4h 7c,blinds,sim,10,886,836,-50,river:FOLD,preflop:FOLD,-,5d 7h Td 9s 4c
+254,2026-12-15 13:14:49,3d 7c,tarde,sim,100,836,10000,9164,preflop:CALL 100; flop:BET 300; preflop:RAISE 200; flop:CALL 3890,flop:BET; turn:BET,sim,7d 6h 2s 6c 8c
+255,2026-12-15 13:18:15,As 8s,cedo,não,100,10000,10000,0,flop:ALL IN 9; flop:ALL IN 9900,preflop:CHECK; flop:CHECK,não,Jc 7h Qh 9d Js
+256,2026-12-15 13:19:40,Ac 6h,blinds,não,100,10000,20200,10200,preflop:CALL 100; flop:CHECK; turn:BET 300; river:ALL IN 9,flop:CHECK; turn:BET; river:BET,sim,Qd 2c 7d Qc Tc
+257,2026-12-15 13:21:14,3d Th,tarde,não,100,20200,29200,9000,preflop:CALL 100; river:RAISE 4; river:RAISE 4100; river:RAISE 4; river:RAISE 4100; river:RAISE 4; river:RAISE 17700,river:RAISE,sim,2h 9d Kh Qd Js
+258,2026-12-15 13:23:10,Jc 5c,meio,não,100,29200,29100,-100,preflop:CALL 100; flop:FOLD,flop:FOLD,sim,3h 8c 9d 3s 2h
+259,2026-12-15 13:25:09,7s 3s,meio,não,100,29100,29000,-100,preflop:CALL 100; turn:FOLD,,-,2h 2c Td Ad Qd
+260,2026-12-15 13:26:23,5d Qs,cedo,não,100,29000,29000,0,preflop:FOLD,preflop:FOLD,sim,9d 3c Qh 6h 4h
+261,2026-12-15 13:28:03,9s 6s,cedo,não,100,29000,10000,-19000,preflop:CALL 100; flop:CHECK; turn:BET 500; river:ALL IN 28400; preflop:CALL 100; flop:CHECK; turn:CHECK; river:CHECK,preflop:CALL; flop:CHECK; turn:BET; river:BET,sim,7d Ts Jd 9h 2s
+262,2026-12-15 13:31:38,As Kd,cedo,não,100,10000,10000,0,preflop:RAISE 300; flop:CALL 100; turn:CALL 800; river:ALL IN 8800,preflop:RAISE; flop:CALL; turn:CALL; river:CALL,parcial,4c Td Qh 2h 6c
+263,2026-12-15 13:33:46,2d Kd,blinds,não,100,10000,9950,-50,turn:FOLD,preflop:FOLD,-,9s 3c 2c Td Ks
+264,2026-12-15 13:35:53,Jc Ah,tarde,não,100,9950,10000,50,preflop:CALL 100; flop:CALL 100; flop:CALL 300; flop:CALL 500; flop:CALL 3; flop:CALL 3000,preflop:RAISE; flop:CALL; turn:CALL,parcial,Ah Qc 6d Kc
+265,2026-12-15 13:42:00,4c 3h,blinds,não,100,10000,11000,1000,preflop:CALL 500; flop:CHECK; turn:BET,preflop:CALL; flop:CHECK; turn:BET,sim,5c 2h Jc 4d
+266,2026-12-15 13:43:09,Jc 2h,tarde,não,500,11000,22500,11500,preflop:CALL 500,preflop:CALL; flop:CALL; river:RAISE,sim,8h 3d 4h 8s Jd
+267,2026-12-15 13:45:02,3d Qc,blinds,não,500,22500,17500,-5000,preflop:CALL 2625; flop:BET 7,preflop:CALL; flop:BET,sim,Ac 3s 3c 4s 2s
+268,2026-12-15 13:47:10,Qs 9h,blinds,não,500,17500,17000,-500,preflop:CALL 500; flop:CHECK; turn:CHECK; turn:FOLD,preflop:CALL; flop:CHECK; turn:CHECK,sim,6d Ks 3h Th
+269,2026-12-15 13:48:29,5s 6c,tarde,não,500,17000,19500,2500,preflop:CALL 500; flop:BET; turn:BET 4,preflop:CALL; flop:BET; turn:BET,sim,5c Ks 6d 7s
+270,2026-12-15 13:49:59,4c 2s,blinds,não,500,19500,19000,-500,flop:CHECK; turn:CHECK; river:FOLD,flop:CHECK; river:FOLD,sim,7h Tc Th 6d Qh
+271,2026-12-15 13:51:26,6c 8s,blinds,não,500,19000,16000,-3000,preflop:CALL 500; flop:CHECK; turn:BET; river:BET; river:FOLD,flop:CHECK; turn:BET; river:BET,sim,7c Js 9c 8d 2h
+272,2026-12-15 13:53:12,Td Jd,tarde,não,500,16000,13000,-3000,preflop:RAISE 1500; river:BET; river:FOLD,preflop:RAISE; turn:CHECK; river:BET,sim,3h 3d 2s As 8s
+273,2026-12-15 13:54:34,7c 8s,blinds,não,500,13000,21000,8000,flop:CALL 500; turn:BET 3; river:ALL IN 9000; river:ALL IN 9; river:ALL IN 9000,flop:CALL; turn:BET; river:BET,sim,2s Ah 8d 7s 9s
+274,2026-12-15 13:56:26,9s 2c,blinds,não,500,21000,22000,1000,preflop:CALL 500; flop:CHECK; turn:CHECK; river:BET 500,preflop:CALL; flop:CHECK; turn:CHECK; river:BET,sim,Jc Js 5d 4h Qc
+275,2026-12-15 13:57:40,6h Jh,tarde,não,500,22000,37000,15000,preflop:CALL 500; flop:BET; turn:BET 4; river:BET 13,preflop:CALL; flop:BET; turn:BET; river:BET,sim,Jc 9s 6d 8c 9d
+277,2026-12-15 14:01:05,7s Ah,blinds,não,10,50000,50000,0,,,-,

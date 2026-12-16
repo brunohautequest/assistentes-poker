@@ -1,0 +1,678 @@
+{
+"AA": {
+"chance": 0.8545,
+"percentil": 0.0045
+},
+"KK": {
+"chance": 0.8374,
+"percentil": 0.009
+},
+"QQ": {
+"chance": 0.7993,
+"percentil": 0.0136
+},
+"JJ": {
+"chance": 0.7775,
+"percentil": 0.0181
+},
+"TT": {
+"chance": 0.7518,
+"percentil": 0.0226
+},
+"99": {
+"chance": 0.7236,
+"percentil": 0.0271
+},
+"88": {
+"chance": 0.69,
+"percentil": 0.0317
+},
+"AKs": {
+"chance": 0.674,
+"percentil": 0.0347
+},
+"77": {
+"chance": 0.6655,
+"percentil": 0.0392
+},
+"AJs": {
+"chance": 0.6574,
+"percentil": 0.0422
+},
+"AKo": {
+"chance": 0.6543,
+"percentil": 0.0513
+},
+"AQs": {
+"chance": 0.6499,
+"percentil": 0.0543
+},
+"AQo": {
+"chance": 0.6418,
+"percentil": 0.0633
+},
+"ATs": {
+"chance": 0.6416,
+"percentil": 0.0664
+},
+"A9s": {
+"chance": 0.6398,
+"percentil": 0.0694
+},
+"AJo": {
+"chance": 0.6353,
+"percentil": 0.0784
+},
+"KQs": {
+"chance": 0.6306,
+"percentil": 0.0814
+},
+"ATo": {
+"chance": 0.6286,
+"percentil": 0.0905
+},
+"KJs": {
+"chance": 0.6262,
+"percentil": 0.0935
+},
+"66": {
+"chance": 0.6206,
+"percentil": 0.098
+},
+"KTs": {
+"chance": 0.6145,
+"percentil": 0.1011
+},
+"A9o": {
+"chance": 0.6141,
+"percentil": 0.1101
+},
+"A8s": {
+"chance": 0.6135,
+"percentil": 0.1131
+},
+"KQo": {
+"chance": 0.6105,
+"percentil": 0.1222
+},
+"A8o": {
+"chance": 0.6057,
+"percentil": 0.1312
+},
+"A7s": {
+"chance": 0.6042,
+"percentil": 0.1342
+},
+"55": {
+"chance": 0.6041,
+"percentil": 0.1388
+},
+"K9s": {
+"chance": 0.6035,
+"percentil": 0.1418
+},
+"A6s": {
+"chance": 0.6025,
+"percentil": 0.1448
+},
+"QJs": {
+"chance": 0.6018,
+"percentil": 0.1478
+},
+"A5s": {
+"chance": 0.5989,
+"percentil": 0.1508
+},
+"KJo": {
+"chance": 0.5974,
+"percentil": 0.1599
+},
+"QTs": {
+"chance": 0.5951,
+"percentil": 0.1629
+},
+"QTo": {
+"chance": 0.5892,
+"percentil": 0.1719
+},
+"A3s": {
+"chance": 0.5877,
+"percentil": 0.175
+},
+"KTo": {
+"chance": 0.5853,
+"percentil": 0.184
+},
+"A7o": {
+"chance": 0.5849,
+"percentil": 0.1931
+},
+"Q9s": {
+"chance": 0.5831,
+"percentil": 0.1961
+},
+"A4s": {
+"chance": 0.5795,
+"percentil": 0.1991
+},
+"K9o": {
+"chance": 0.5789,
+"percentil": 0.2081
+},
+"JTs": {
+"chance": 0.5784,
+"percentil": 0.2112
+},
+"K8s": {
+"chance": 0.5769,
+"percentil": 0.2142
+},
+"A5o": {
+"chance": 0.5769,
+"percentil": 0.2232
+},
+"A6o": {
+"chance": 0.5763,
+"percentil": 0.2323
+},
+"K7s": {
+"chance": 0.5737,
+"percentil": 0.2353
+},
+"QJo": {
+"chance": 0.5731,
+"percentil": 0.2443
+},
+"A4o": {
+"chance": 0.5709,
+"percentil": 0.2534
+},
+"44": {
+"chance": 0.5697,
+"percentil": 0.2579
+},
+"K6s": {
+"chance": 0.5663,
+"percentil": 0.2609
+},
+"A2s": {
+"chance": 0.5658,
+"percentil": 0.264
+},
+"J9s": {
+"chance": 0.5656,
+"percentil": 0.267
+},
+"A3o": {
+"chance": 0.5637,
+"percentil": 0.276
+},
+"K5s": {
+"chance": 0.5604,
+"percentil": 0.279
+},
+"K8o": {
+"chance": 0.5603,
+"percentil": 0.2881
+},
+"K4s": {
+"chance": 0.5579,
+"percentil": 0.2911
+},
+"K7o": {
+"chance": 0.5556,
+"percentil": 0.3002
+},
+"Q9o": {
+"chance": 0.5537,
+"percentil": 0.3092
+},
+"Q8s": {
+"chance": 0.5537,
+"percentil": 0.3122
+},
+"A2o": {
+"chance": 0.5499,
+"percentil": 0.3213
+},
+"JTo": {
+"chance": 0.5453,
+"percentil": 0.3303
+},
+"K5o": {
+"chance": 0.5433,
+"percentil": 0.3394
+},
+"K6o": {
+"chance": 0.5418,
+"percentil": 0.3484
+},
+"33": {
+"chance": 0.539,
+"percentil": 0.3529
+},
+"J8s": {
+"chance": 0.5356,
+"percentil": 0.356
+},
+"Q6s": {
+"chance": 0.5351,
+"percentil": 0.359
+},
+"Q8o": {
+"chance": 0.5345,
+"percentil": 0.368
+},
+"K2s": {
+"chance": 0.5337,
+"percentil": 0.371
+},
+"Q7s": {
+"chance": 0.5321,
+"percentil": 0.3741
+},
+"K3s": {
+"chance": 0.5318,
+"percentil": 0.3771
+},
+"T9s": {
+"chance": 0.5292,
+"percentil": 0.3801
+},
+"J9o": {
+"chance": 0.5252,
+"percentil": 0.3891
+},
+"K4o": {
+"chance": 0.5215,
+"percentil": 0.3982
+},
+"J7s": {
+"chance": 0.5201,
+"percentil": 0.4012
+},
+"Q5s": {
+"chance": 0.5181,
+"percentil": 0.4042
+},
+"98s": {
+"chance": 0.5152,
+"percentil": 0.4072
+},
+"Q3s": {
+"chance": 0.5138,
+"percentil": 0.4103
+},
+"Q7o": {
+"chance": 0.5138,
+"percentil": 0.4193
+},
+"Q6o": {
+"chance": 0.5134,
+"percentil": 0.4284
+},
+"K2o": {
+"chance": 0.5132,
+"percentil": 0.4374
+},
+"T9o": {
+"chance": 0.5115,
+"percentil": 0.4465
+},
+"J8o": {
+"chance": 0.5113,
+"percentil": 0.4555
+},
+"T8s": {
+"chance": 0.5109,
+"percentil": 0.4585
+},
+"K3o": {
+"chance": 0.5098,
+"percentil": 0.4676
+},
+"Q4s": {
+"chance": 0.5092,
+"percentil": 0.4706
+},
+"J5s": {
+"chance": 0.507,
+"percentil": 0.4736
+},
+"22": {
+"chance": 0.5068,
+"percentil": 0.4781
+},
+"T7s": {
+"chance": 0.5028,
+"percentil": 0.4811
+},
+"Q5o": {
+"chance": 0.5014,
+"percentil": 0.4902
+},
+"J6s": {
+"chance": 0.4988,
+"percentil": 0.4932
+},
+"J7o": {
+"chance": 0.4958,
+"percentil": 0.5023
+},
+"T7o": {
+"chance": 0.4943,
+"percentil": 0.5113
+},
+"Q2s": {
+"chance": 0.4924,
+"percentil": 0.5143
+},
+"J3s": {
+"chance": 0.4917,
+"percentil": 0.5173
+},
+"T8o": {
+"chance": 0.4898,
+"percentil": 0.5264
+},
+"Q4o": {
+"chance": 0.4898,
+"percentil": 0.5354
+},
+"Q2o": {
+"chance": 0.4888,
+"percentil": 0.5445
+},
+"J4s": {
+"chance": 0.4883,
+"percentil": 0.5475
+},
+"98o": {
+"chance": 0.4869,
+"percentil": 0.5566
+},
+"T6s": {
+"chance": 0.4866,
+"percentil": 0.5596
+},
+"Q3o": {
+"chance": 0.4855,
+"percentil": 0.5686
+},
+"J6o": {
+"chance": 0.4825,
+"percentil": 0.5777
+},
+"96s": {
+"chance": 0.4822,
+"percentil": 0.5807
+},
+"87s": {
+"chance": 0.4808,
+"percentil": 0.5837
+},
+"97s": {
+"chance": 0.48,
+"percentil": 0.5867
+},
+"J5o": {
+"chance": 0.4718,
+"percentil": 0.5958
+},
+"T5s": {
+"chance": 0.4698,
+"percentil": 0.5988
+},
+"86s": {
+"chance": 0.4696,
+"percentil": 0.6018
+},
+"T3s": {
+"chance": 0.4677,
+"percentil": 0.6048
+},
+"J2s": {
+"chance": 0.4663,
+"percentil": 0.6078
+},
+"T4s": {
+"chance": 0.4648,
+"percentil": 0.6109
+},
+"J4o": {
+"chance": 0.4645,
+"percentil": 0.6199
+},
+"76s": {
+"chance": 0.463,
+"percentil": 0.6229
+},
+"97o": {
+"chance": 0.4625,
+"percentil": 0.632
+},
+"95s": {
+"chance": 0.4588,
+"percentil": 0.635
+},
+"J3o": {
+"chance": 0.4587,
+"percentil": 0.644
+},
+"T6o": {
+"chance": 0.4558,
+"percentil": 0.6531
+},
+"85s": {
+"chance": 0.4524,
+"percentil": 0.6561
+},
+"T5o": {
+"chance": 0.4491,
+"percentil": 0.6652
+},
+"96o": {
+"chance": 0.4487,
+"percentil": 0.6742
+},
+"T2s": {
+"chance": 0.4478,
+"percentil": 0.6772
+},
+"87o": {
+"chance": 0.4459,
+"percentil": 0.6863
+},
+"J2o": {
+"chance": 0.4425,
+"percentil": 0.6953
+},
+"T4o": {
+"chance": 0.4418,
+"percentil": 0.7044
+},
+"93s": {
+"chance": 0.4405,
+"percentil": 0.7074
+},
+"75s": {
+"chance": 0.4376,
+"percentil": 0.7104
+},
+"65s": {
+"chance": 0.4323,
+"percentil": 0.7134
+},
+"86o": {
+"chance": 0.4304,
+"percentil": 0.7225
+},
+"94s": {
+"chance": 0.4303,
+"percentil": 0.7255
+},
+"92s": {
+"chance": 0.4273,
+"percentil": 0.7285
+},
+"95o": {
+"chance": 0.426,
+"percentil": 0.7376
+},
+"T2o": {
+"chance": 0.4258,
+"percentil": 0.7466
+},
+"84s": {
+"chance": 0.4258,
+"percentil": 0.7496
+},
+"76o": {
+"chance": 0.4228,
+"percentil": 0.7587
+},
+"T3o": {
+"chance": 0.4204,
+"percentil": 0.7677
+},
+"74s": {
+"chance": 0.4178,
+"percentil": 0.7707
+},
+"85o": {
+"chance": 0.4153,
+"percentil": 0.7798
+},
+"54s": {
+"chance": 0.4149,
+"percentil": 0.7828
+},
+"64s": {
+"chance": 0.4107,
+"percentil": 0.7858
+},
+"94o": {
+"chance": 0.4082,
+"percentil": 0.7949
+},
+"73s": {
+"chance": 0.4081,
+"percentil": 0.7979
+},
+"83s": {
+"chance": 0.4078,
+"percentil": 0.8009
+},
+"82s": {
+"chance": 0.407,
+"percentil": 0.8039
+},
+"65o": {
+"chance": 0.4063,
+"percentil": 0.813
+},
+"93o": {
+"chance": 0.4061,
+"percentil": 0.822
+},
+"75o": {
+"chance": 0.3968,
+"percentil": 0.8311
+},
+"63s": {
+"chance": 0.3959,
+"percentil": 0.8341
+},
+"84o": {
+"chance": 0.3953,
+"percentil": 0.8431
+},
+"92o": {
+"chance": 0.3931,
+"percentil": 0.8522
+},
+"53s": {
+"chance": 0.3864,
+"percentil": 0.8552
+},
+"72s": {
+"chance": 0.3826,
+"percentil": 0.8582
+},
+"54o": {
+"chance": 0.3819,
+"percentil": 0.8673
+},
+"43s": {
+"chance": 0.3817,
+"percentil": 0.8703
+},
+"74o": {
+"chance": 0.3812,
+"percentil": 0.8793
+},
+"52s": {
+"chance": 0.381,
+"percentil": 0.8824
+},
+"64o": {
+"chance": 0.3795,
+"percentil": 0.8914
+},
+"83o": {
+"chance": 0.3789,
+"percentil": 0.9005
+},
+"42s": {
+"chance": 0.3754,
+"percentil": 0.9035
+},
+"82o": {
+"chance": 0.3751,
+"percentil": 0.9125
+},
+"73o": {
+"chance": 0.37,
+"percentil": 0.9216
+},
+"63o": {
+"chance": 0.368,
+"percentil": 0.9306
+},
+"62s": {
+"chance": 0.3658,
+"percentil": 0.9336
+},
+"43o": {
+"chance": 0.3638,
+"percentil": 0.9427
+},
+"32s": {
+"chance": 0.3614,
+"percentil": 0.9457
+},
+"53o": {
+"chance": 0.3606,
+"percentil": 0.9548
+},
+"52o": {
+"chance": 0.3447,
+"percentil": 0.9638
+},
+"72o": {
+"chance": 0.3418,
+"percentil": 0.9729
+},
+"62o": {
+"chance": 0.3327,
+"percentil": 0.9819
+},
+"42o": {
+"chance": 0.3326,
+"percentil": 0.991
+},
+"32o": {
+"chance": 0.3243,
+"percentil": 1.0
+}
+}
